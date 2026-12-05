@@ -64,7 +64,7 @@ This project is intended for personal installation in Mozilla Firefox.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gumtree-quote-firefox.git
+git clone https://github.com/haj-mirza-mmd/gumtree-quote-firefox.git
 ```
 
 Or download the ZIP archive and extract it.
